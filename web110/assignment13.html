@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Assignment 13</title>
+    <link href="style.css" rel="stylesheet" type="text/css">
+</head>
+
+<body>
+    <h1>Assignment 13</h1>
+
+    <h2>Single-Table SELECT Statements</h2>
+
+    <p>These queries pull information from the Customers table in the Northwind sample database.</p>
+
+    <ul>
+        <li>SELECT * FROM Customers;</li>
+        <li>SELECT CustomerID, CustomerName FROM Customers;</li>
+        <li>SELECT CustomerName, Address, City, PostalCode FROM Customers WHERE Country = 'UK';</li>
+        <li>SELECT ContactName, CustomerName FROM Customers ORDER BY ContactName;</li>
+        <li>SELECT COUNT(*) FROM Customers;</li>
+        <li>SELECT Country, COUNT(*) FROM Customers GROUP BY Country;</li>
+        <li>SELECT Country, COUNT(*) FROM Customers GROUP BY Country ORDER BY COUNT(*) DESC, Country ASC;</li>
+        <li>SELECT Country, COUNT(*) FROM Customers GROUP BY Country HAVING COUNT(*) &gt; 10 ORDER BY COUNT(*) DESC,
+            Country ASC;</li>
+    </ul>
+
+    <h2>INSERT, UPDATE, and DELETE Statements</h2>
+
+    <p>These statements add a new shipper, change product prices and the shipper's name, and then delete the shipper.
+    </p>
+
+    <ul>
+        <li>INSERT INTO Shippers (ShipperID, ShipperName, Phone) VALUES (4, 'On Time Delivery', '(503) 555-0123');</li>
+        <li>UPDATE Products SET Price = Price + 1;</li>
+        <li>UPDATE Products SET Price = Price - 1;</li>
+        <li>UPDATE Shippers SET ShipperName = 'On-Time Delivery' WHERE ShipperID = 4;</li>
+        <li>DELETE FROM Shippers WHERE ShipperID = 4;</li>
+    </ul>
+
+    <h2>Assignment 13 Summary</h2>
+
+    <p>In this session we learned about creating databases and SQL. Fortunately, I’ve taken a course specifically on
+        this subject as part of my certificate program. I have a baseline understanding of creating databases and
+        writing SQL queries using SQL Server Management Studio.
+
+        As I reviewed the W3Schools tutorial and worked through the session activities, a lot of the things I had
+        learned previously began coming back to me. I appreciated that I could practice writing the queries on the
+        website without having to download additional software. I refreshed my knowledge of SELECT statements where I
+        was able to filter for the data I wanted to look up from a database. I also had an opportunity to get a refresh
+        on statements like COUNT, GROUP BY and ORDER BY. These commands help to organize large amounts of data and find
+        the information you’re looking for. I also practiced adding, updating, and deleting information from a database,
+        and I learned about how a website can use HTML and SQL to work together by pulling information from a database
+        and displaying it on the page. Being able to practice these commands again helped me remember how they work and
+        when to use them. I also realized how important it is to write queries correctly because even small mistakes can
+        affect the results.
+
+        Having an understanding of databases can be helpful in a future IT or a data management job. In the class I’ve
+        taken on this subject, I created a database from scratch that helped me organize my sewing projects, the
+        materials I used, the costs, the labor and the end prices. Databases can be very beneficial for any business by
+        helping organize necessary data to improve operations. Having worked on my own database before also helped me
+        connect what we learned this week to something I have actually used in a real project. Overall, this week’s
+        lesson was a good review on what I have some experience in. I was able to refresh my knowledge on SQL queries,
+        and now I have a better understanding of how databases and html work together.</p>
+
+</body>
+
+</html>
